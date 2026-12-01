@@ -1,0 +1,9 @@
+{
+  "name": "zozopack-com-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ZOZO PACK (zozopack.com) Custom Dual-Scratch Card 3D Studio + Supabase Logo & Order Cloud Sync",
+  "engines": {
+    "node": ">=20.x"
+  }
+}
